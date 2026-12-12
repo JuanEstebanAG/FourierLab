@@ -1,4 +1,4 @@
-# 🌊 Métodos de Fourier
+# 🌊 FourierLab — Métodos de Fourier: calor, espectros y voz
 
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat&logo=mathworks&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 
